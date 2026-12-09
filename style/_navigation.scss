@@ -1,9 +1,9 @@
-.desktop-navigation {
+.desktop-navigation,.mobile-navigation{
   position: fixed;
-    width: 100%;
-    background-color: white;
-    z-index: 1;
-    box-shadow: $box-shadow;
+  width: 100%;
+  background-color: white;
+  z-index: 1;
+  box-shadow: $box-shadow;
 }
 
 .desktop-navigation__wrap {
